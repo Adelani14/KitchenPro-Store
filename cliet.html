@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KitchenPro Store</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f8f7ff;
+        }
+
+        .product-card {
+            border-radius: 15px;
+        }
+
+        .cart-count {
+            background: red;
+            color: white;
+            border-radius: 50%;
+            font-size: 12px;
+            padding: 3px 7px;
+            position: absolute;
+            top: -6px;
+            right: -8px;
+        }
+        img{
+            width: 250px;
+            height: 250px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3 fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">KitchenPro</a>
+
+            <div class="ms-auto position-relative">
+
+                <input type="search" placeholder="search store" class="border-primary b-1 p-3 mt-1 rounded-pill"
+                    style="height: 40px;">
+
+                <button class="btn btn-outline-primary position-relative"><a href="cart.html"
+                        class="text-decoration-none ">
+                        🛒 Cart
+                        <span id="cartCount" class="cart-count">0</span></a>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center mt-5">
+        <h2 class="fw-bold">Shop Kitchen Essentials</h2>
+        <p class="text-muted">Browse our best-selling cookware and utensils</p>
+    </header>
+
+
+
+    <section class="container pb-5">
+        <div id="errorMessage" style="display:none; background:red; color:white; padding:10px; border-radius:5px;">
+            Product already in Carts !
+        </div>
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card product-card shadow-sm">
+                    <div id="img">
+                        <img src="image/fryingpan.jpeg" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" id="Pname">Non-Stick Frying Pan</h5>
+                        <p class="text-muted">Perfect for everyday cooking.</p>
+                        <h6 class="fw-bold" id="amount">₦8,000</h6>
+                        <small id="" class=" text-danger d-none">Product already in Carts</small>
+                        <button class="btn btn-primary w-100 addToCart" onclick="addToCart(this);"
+                            data-name="Non-Stick Frying Pan" data-price="#8000"
+                            data-description="Perfect for everyday cooking." data-image="image/fryingpan.jpeg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-3">
+                <div class="card product-card shadow-sm">
+                    <div id="img">
+
+                        <img src="image/knife1.jpeg" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" id="Pname">Knife Set (7 pcs)</h5>
+                        <p class="text-muted">High-quality stainless steel.</p>
+                        <h6 class="fw-bold" id="amount">₦12,500</h6>
+                        <button class="btn btn-primary w-100 addToCart" onclick="addToCart(this);"
+                            data-name="Knife Set (7 pcs)" data-price="#12500"
+                            data-description="High-quality stainless steel." data-image="image/knife1.jpeg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card product-card shadow-sm">
+                    <div id="img">
+
+                        <img src="image/container.jpeg" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold" id="Pname">Food Storage Set</h5>
+                        <p class="text-muted">Air-tight containers for daily use.</p>
+                        <h6 class="fw-bold" id="amount">₦9,000</h6>
+                        <button class="btn btn-primary w-100 addToCart" onclick="addToCart(this);"
+                            data-name="Food Storage Set" data-price="#9000"
+                            data-description="Air-tight containers for daily use." data-image="image/container.jpeg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card product-card shadow-sm">
+                    <div id="img">
+
+                        <img src="image/woodspone.jpeg" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">High quality Wooden Spone</h5>
+                        <p class="text-muted">Perfect for everyday cooking.</p>
+                        <h6 class="fw-bold" id="amount">₦8,000</h6>
+                        <button class="btn btn-primary w-100 addToCart" onclick="addToCart(this);"
+                            data-name="High quality Wooden Spone" data-price="#8000"
+                            data-description="Perfect for everyday cooking" data-image="image/woodspone.jpeg">Add to
+                            Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div id="show"></div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+
+</html>
